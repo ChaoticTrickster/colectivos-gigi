@@ -2,7 +2,7 @@
 // UI: Material Web Components + Leaflet (OpenStreetMap).
 
 import { obtenerProximos } from './proximos.js';
-import { obtenerHorarios, DIAS, diaHoy } from './horarios.js';
+import { obtenerHorarios, DIAS, diaHoy, ahoraAR } from './horarios.js';
 import { obtenerCoches } from './coches.js';
 
 const CLIENTE_ID = 413;
@@ -461,7 +461,8 @@ function pintarHorarios(parada, data) {
   dlgHorariosBody.innerHTML = html;
   const tabs = document.getElementById('tabs-horarios');
   const cont = document.getElementById('horarios-contenido');
-  const ahoraMin = new Date().getHours() * 60 + new Date().getMinutes();
+  const _ar = ahoraAR();
+  const ahoraMin = _ar.h * 60 + _ar.min;
 
   const render = key => {
     const lista = Array.isArray(data[key]) ? data[key] : [];
