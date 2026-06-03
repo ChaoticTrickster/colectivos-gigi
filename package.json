@@ -1,0 +1,14 @@
+{
+  "name": "bondi-novia",
+  "version": "1.0.0",
+  "description": "App de horarios y recorrido de bondis (Pehuenche NQN) - linea 19",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {}
+}
